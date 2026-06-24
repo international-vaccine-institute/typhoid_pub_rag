@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+anthropic
+chromadb
+pypdf
+python-dotenv
+pandas
+pdfplumber
+google-genai
